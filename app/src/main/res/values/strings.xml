@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">万龙洲供应链</string>
     <!-- 线上系统地址（真正生效的默认值在 MainActivity.kt 的 DEFAULT_URL） -->
-    <string name="default_url">http://192.168.0.99:3091/hotel_requisition.html</string>
+    <string name="default_url">http://luquancun.asia:3091/</string>
 
     <!-- 闪屏 -->
     <string name="splash_title">万龙洲供应链申购系统</string>

@@ -976,7 +976,7 @@ class MainActivity : Activity() {
     }
 
     companion object {
-        private const val DEFAULT_URL = "http://192.168.0.99:3091/hotel_requisition.html"
+        private const val DEFAULT_URL = "http://luquancun.asia:3091/"
         private const val PREFS = "wlz_supply"
         private const val KEY_URL = "server_url"
         private const val REQ_FILE = 1001
